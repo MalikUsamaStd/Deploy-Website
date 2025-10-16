@@ -1,0 +1,95 @@
+/* Home.css */
+
+.home-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 0 10%;
+  min-height: 100vh !important;
+  width: 100%;
+  background: linear-gradient(135deg, #1c1c1c, #121212);
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  box-sizing: border-box;
+
+  /* Curly Bottom */
+}
+
+
+.home-text {
+  flex: 1;
+}
+
+.home-text h3 {
+  font-size: 18px;
+  font-weight: 400;
+  color: #f0a500;
+  margin-bottom: 15px;
+}
+
+.home-text h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.home-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.home-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #f0a500, #ff7300);
+  color: #fff;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.home-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #ff7300, #d35400);
+}
+
+.home-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.home-image-container img {
+  max-width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.home-image-container img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .home-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .home-text h1 {
+    font-size: 32px;
+  }
+
+  .home-image-container {
+    margin-top: 30px;
+  }
+}

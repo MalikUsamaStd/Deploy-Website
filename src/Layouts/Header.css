@@ -1,0 +1,37 @@
+/* Navbar brand logo */
+.brand-logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #f8f9fa !important;
+  letter-spacing: 1px;
+}
+
+/* Nav links */
+.nav-links .nav-item {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #bbb;
+  font-size: 1rem;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 4px;
+}
+
+/* Hover effect */
+.nav-links .nav-item:hover {
+  color: #fff;
+  border-bottom: 2px solid #0d6efd; /* blue highlight */
+}
+
+/* Active link */
+.nav-links .nav-item.active {
+  color: #0d6efd !important;
+  font-weight: 600;
+  border-bottom: 2px solid #0d6efd;
+}
+
+
+/* Navbar background */
+.custom-navbar {
+  background: linear-gradient(90deg, #0d0d0d, #1a1a1a);
+  padding: 10px 0;
+}

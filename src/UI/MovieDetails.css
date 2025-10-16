@@ -1,0 +1,91 @@
+/* MovieDetails.css */
+
+.heroes-container {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 2rem auto;
+  padding: 0;
+}
+
+.main-containers {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 2rem;
+  background: #1e1e2f;
+  color: #fff;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 90%;
+  max-width: 1000px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main-containers:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+}
+
+.image1-container {
+  width: 300px;
+  height: 450px;
+
+}
+
+.image1-container img {
+  border-radius: 12px;
+  max-width: 300px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 3px solid #ff4757;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.Details {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.Details h2 {
+  font-size: 2rem;
+  color: #ffda79;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #ffda79;
+  padding-bottom: 0.5rem;
+}
+
+.Actors p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0.3rem 0;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+}
+
+.Actors p strong {
+  color: #ff4757;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .main-containers {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .image1-container img {
+    max-width: 250px;
+  }
+
+  .Details h2 {
+    font-size: 1.5rem;
+  }
+}

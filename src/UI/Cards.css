@@ -1,0 +1,111 @@
+/* Grid layout for movie cards */
+ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* auto responsive */
+  gap: 25px;
+  list-style: none;
+  padding: 40px;
+  margin: 0;
+}
+
+/* Card outer container */
+.hero-container {
+  background: #1c1c1c; /* dark theme */
+  border-radius: 18px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-container:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Image section */
+.image-container {
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  position: relative;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.hero-container:hover .image-container img {
+  transform: scale(1.08);
+}
+
+/* Overlay gradient on hover */
+.image-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.hero-container:hover .image-container::after {
+  opacity: 1;
+}
+
+/* Card content */
+.main-container {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Title */
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #f0a500;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Subtitle / details */
+.details {
+  font-size: 14px;
+  color: #bbb;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Ticket container (button area) */
+.ticket-container {
+  text-align: center;
+  margin-top: auto;
+}
+
+/* Button styling */
+.ticket-buy-btn {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+
+.ticket-buy-btn:hover {
+  background: linear-gradient(135deg, #ee0979, #ff6a00);
+  box-shadow: 0px 5px 20px rgba(238, 9, 121, 0.4);
+  transform: scale(1.08);
+}
